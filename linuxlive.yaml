@@ -22,7 +22,6 @@ branding:
   splash:
     images: []
     script: assets/splash/splash.script
-    images:
 settings:
   language: en_GB
   keyboard: "gb"
