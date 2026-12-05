@@ -20,6 +20,7 @@ branding:
   logo: assets/logo.png
   accent_color: "#d69b55"
   splash:
+    images: []
     script: assets/splash/splash.script
     images:
 settings:
